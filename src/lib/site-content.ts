@@ -343,21 +343,21 @@ export const supportBases: SupportBase[] = [
     city: "SÃO PAULO",
     uf: "SP",
     mapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Chacara+Santo+Antonio+Sao+Paulo+SP",
+      "https://maps.app.goo.gl/aarN8hAsDKvZ9c1u6",
   },
   {
     name: "Base Recreio",
     city: "RIO DE JANEIRO",
     uf: "RJ",
     mapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Recreio+dos+Bandeirantes+Rio+de+Janeiro+RJ",
+      "https://maps.app.goo.gl/Q74Eq3CtHriiAZGs8",
   },
   {
-    name: "Escritório da Recreio – Centro",
+    name: "Escritório da EntreGô Recreio – Centro",
     city: "RIO DE JANEIRO",
     uf: "RJ",
     mapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=Centro+Rio+de+Janeiro+RJ",
+      "https://maps.app.goo.gl/fdBtbXTB4wRCFTUv8",
   },
 ];
 
