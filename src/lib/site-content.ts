@@ -1,5 +1,4 @@
-export const WHATSAPP_URL =
-  "https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20como%20rodar%20com%20a%20EntreG%C3%B4%20Sumarezinho.";
+export const WHATSAPP_URL = "https://wa.me/5511917051737";
 
 export const INSTAGRAM_URL = "https://instagram.com/entregosumarezinho";
 
@@ -19,17 +18,17 @@ export const whatsappContacts: WhatsAppContact[] = [
   {
     uf: "SP",
     base: "São Paulo",
-    href: "https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20rodar%20com%20a%20EntreG%C3%B4%20Sumarezinho%20em%20S%C3%A3o%20Paulo.",
+    href: WHATSAPP_URL,
   },
   {
     uf: "RJ",
     base: "Rio de Janeiro",
-    href: "https://wa.me/5521999999999?text=Ol%C3%A1!%20Quero%20rodar%20com%20a%20EntreG%C3%B4%20Sumarezinho%20no%20Rio%20de%20Janeiro.",
+    href: "https://wa.me/5521967607131",
   },
   {
     uf: "CE",
     base: "Fortaleza",
-    href: "https://wa.me/5585999999999?text=Ol%C3%A1!%20Quero%20rodar%20com%20a%20EntreG%C3%B4%20Sumarezinho%20em%20Fortaleza.",
+    href: "https://wa.me/5585986037094",
   },
 ];
 
