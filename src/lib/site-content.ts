@@ -1,6 +1,6 @@
 export const WHATSAPP_URL = "https://wa.me/5511917051737";
 
-export const INSTAGRAM_URL = "https://instagram.com/entregosumarezinho";
+export const INSTAGRAM_URL = "https://www.instagram.com/entrego_sumarezinho/";
 
 export const brand = {
   name: "EntreGô Sumarezinho",
