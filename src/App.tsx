@@ -625,7 +625,7 @@ function About() {
       <Reveal className="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
         <div className="grid gap-10 lg:grid-cols-[0.6fr_1.4fr]">
           <div>
-            <Eyebrow>A empresa</Eyebrow>
+            <Eyebrow>A franquia</Eyebrow>
             <h2 className="mt-3 text-4xl font-bold sm:text-5xl">Quem somos?</h2>
           </div>
           <div>

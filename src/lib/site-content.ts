@@ -372,9 +372,9 @@ export const faqs: FaqItem[] = [
       "Não. Se você ainda não tem cadastro no iFood para Entregadores, nossa equipe te orienta passo a passo pelo WhatsApp até a ativação.",
   },
   {
-    question: "Já rodo como Nuvem, posso migrar para a EntreGô Sumarezinho?",
+    question: "Já rodo como Nuvem, posso me tornar franqueado da EntreGô Sumarezinho?",
     answer:
-      "Sim! Fazemos a orientação completa para a migração de Nuvem para Operador Logístico (OL) de forma rápida e sem burocracia.",
+      "Sim! A franquia EntreGô Sumarezinho orienta você em todas as etapas para deixar a modalidade Nuvem e se tornar um entregador franqueado.",
   },
   {
     question: "É obrigatório ter MEI para começar a rodar?",
@@ -399,7 +399,7 @@ export const faqs: FaqItem[] = [
 ];
 
 export const about =
-  "Criada a partir de uma grande oportunidade e com a ajuda e dedicação de uma equipe empenhada, a EntreGô Sumarezinho nasce com o intuito de aprimorar o sistema de entregas via aplicativo. Com o modelo de franquia da EntreGô Sumarezinho, todos os entregadores parceiros são microempreendedores e têm todos os benefícios que um MEI pode obter, somados às vantagens de prestar serviços a uma franquia.";
+  "Criada a partir de uma grande oportunidade e com a ajuda e dedicação de uma equipe empenhada, a franquia EntreGô Sumarezinho nasceu para aprimorar o sistema de entregas via aplicativo. Os entregadores franqueados são microempreendedores e têm os benefícios do MEI, além das vantagens de prestar serviços à franquia.";
 
 export const company = {
   legalName: "Master Delivery Express LTDA",
